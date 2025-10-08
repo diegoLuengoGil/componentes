@@ -1,0 +1,21 @@
+html,
+body {
+  /* Asegura que ocupan el 100% de la ventana */
+  height: 100%;
+  width: 100%;
+  margin: 0; /* Elimina el margen por defecto del navegador */
+}
+
+#app {
+  /* Contenedor principal de la aplicación */
+  height: 100%;
+
+  /* 1. Habilita Flexbox */
+  display: flex;
+
+  /* 2. Centra los ítems horizontalmente */
+  justify-content: center;
+
+  /* 3. Centra los ítems verticalmente */
+  align-items: center;
+}
